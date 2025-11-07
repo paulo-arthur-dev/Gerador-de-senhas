@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas</title>
+    <link rel="shortcut icon" href="assets/svg/key-solid-full.svg" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <main>
+        <h1>Gerador de Senhas</h1>
+        <p>Utilize esse gerador para criar uma senha aleatória</p>
+
+        <div class="input-botoes">
+            <div>
+                
+                <input type="text" name="password" id="password">
+
+                <button id="copiar" title="Copiar"> <i class="fa-regular fa-copy"></i> </button>
+                <button id="reload" title="Renovar senha"> <i class="fa-solid fa-rotate"></i> </button>
+
+            </div>
+        </div>
+
+        <div class="caracs-checks">
+            <label for="password-length">Caracteres: <span></span> </label>
+
+            <div class="checkboxes">
+                
+                <div>
+                    <input type="checkbox" name="" id="maiusculas" checked>
+                    <label for="maiusculas">Maiúsculas</label>
+                </div>
+                
+                <div>
+                    <input type="checkbox" name="" id="numeros" checked>
+                    <label for="numeros">Números</label>
+                </div>
+                
+                <div>
+                    <input type="checkbox" name="" id="simbolos" checked>
+                    <label for="simbolos">Símbolos</label>
+                </div>
+
+            </div>
+        </div>
+
+        <input type="range" name="password-length" id="password-length" value="16" min="4" max="64">
+    </main>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
