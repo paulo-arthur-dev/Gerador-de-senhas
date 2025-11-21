@@ -60,6 +60,7 @@ inputRange.addEventListener('input', () => {
     gerarSenha()
 })
 
+//Eventos de input check
 checkMaiusculas.addEventListener('change', gerarSenha)
 checkNumeros.addEventListener('change', gerarSenha)
 checkSimbolos.addEventListener('change', gerarSenha)

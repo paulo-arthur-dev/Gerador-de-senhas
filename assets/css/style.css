@@ -13,8 +13,9 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     text-align: center;
     color: #252525;
-    height: 100vh;
+    min-height: 100vh;
     width: 100vw;
+    padding: 20px;
 }
 
 main {
@@ -22,8 +23,8 @@ main {
     flex-direction: column;
     gap: 20px;
     
-    max-width: 80%;
-
+    max-width: 90%;
+    width: 100%;
 }
 
 main h1 {
@@ -36,20 +37,21 @@ main p {
 
 .input-botoes {
     background-color: white;
-    padding-top: 25px;
-    padding-right: 15px;
-    padding-left: 15px;
-    padding-bottom: 0px;
-    margin: 0px 20px;
+    padding: 25px 15px 0px 15px;
+    margin: 0px 20px 20px 20px;
     border-radius: 8px;
     border: 2px solid black;
     box-shadow: 7px 7px 0px black;
-    margin-bottom: 20px;
+}
+
+.input-botoes div {
+    padding-bottom: 10px;
 }
 
 input[type='checkbox'] {
     height: 25px;
     width: 25px;
+    cursor: pointer;
 }
 
 #password {
@@ -57,6 +59,9 @@ input[type='checkbox'] {
     font-weight: 700;
     border: none;
     margin-bottom: 20px;
+    width: 100%;
+    padding: 10px;
+    word-break: break-all;
 }
 
 button {
@@ -75,18 +80,165 @@ button:hover {
 
 .caracs-checks {
     display: flex;
-    justify-content: space-between;
+    flex-direction: column;
+    gap: 20px;
     font-size: 1.3rem;
+    padding: 0px 20px;
 }
 
 .checkboxes {
     display: flex;
     gap: 30px;
-
-    /* border: 1px dashed black; */
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
 .checkboxes div {
     display: flex;
     gap: 5px;
+    align-items: center;
+}
+
+#password-length {
+    width: 90%;
+    margin: 0 auto 20px auto;
+    height: 8px;
+    cursor: pointer;
+}
+
+/* Tablets (768px e acima) */
+@media (min-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    main {
+        max-width: 80%;
+    }
+
+    main h1 {
+        font-size: 2.5rem;
+    }
+
+    main p {
+        font-size: 1.5rem;
+    }
+
+    .input-botoes {
+        padding: 25px 15px 0px 15px;
+        margin: 0px 20px 20px 20px;
+    }
+
+    #password {
+        font-size: 2rem;
+    }
+
+    .caracs-checks {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .checkboxes {
+        gap: 30px;
+        justify-content: flex-end;
+    }
+
+    #password-length {
+        width: 90%;
+    }
+}
+
+/* Desktops (1024px e acima) */
+@media (min-width: 1024px) {
+    body {
+        height: 100vh;
+        padding: 0;
+    }
+
+    main {
+        max-width: 80%;
+    }
+
+    main h1 {
+        font-size: 2.5rem;
+    }
+
+    main p {
+        font-size: 1.5rem;
+    }
+
+    .input-botoes {
+        padding: 25px 15px 0px 15px;
+        margin: 0px 20px 20px 20px;
+    }
+
+    #password {
+        font-size: 2rem;
+    }
+
+    .caracs-checks {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .checkboxes {
+        gap: 30px;
+        justify-content: flex-end;
+    }
+
+    button:hover {
+        transform: scale(1.20);
+    }
+}
+
+/* Mobile pequeno (até 480px) */
+@media (max-width: 480px) {
+    main h1 {
+        font-size: 1.8rem;
+    }
+
+    main p {
+        font-size: 1rem;
+    }
+
+    .input-botoes {
+        padding: 20px 10px 0px 10px;
+        margin: 0px 10px 20px 10px;
+        box-shadow: 5px 5px 0px black;
+    }
+
+    input[type='checkbox'] {
+        height: 20px;
+        width: 20px;
+    }
+
+    #password {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
+
+    button {
+        font-size: 1.5rem;
+        margin-left: 5px;
+    }
+
+    .caracs-checks {
+        font-size: 1rem;
+        gap: 15px;
+    }
+
+    .checkboxes {
+        flex-direction: column;
+        align-items: end;
+        gap: 20px;
+    }
+
+    .checkboxes div {
+        flex-direction: row-reverse;
+        gap: 5px;
+    }
+
+    #password-length {
+        width: 95%;
+    }
 }
